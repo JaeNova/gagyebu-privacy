@@ -19,9 +19,9 @@ article+article{border-top:1px solid #8888;margin-top:3.5rem}
 <nav><a href="#de" lang="de">Deutsch</a><a href="#en" lang="en">English</a><a href="#ko" lang="ko">한국어</a></nav>
 <article id="de" lang="de">
 <h1>Datenschutzerklärung</h1>
-<p>Android-App Gagyebu (가계부) · Stand 28.12.2026</p>
+<p>Android-App Gagyebu (가계부) · Stand 29.12.2026</p>
 <h2>Zusammenfassung</h2>
-<ul><li>Es gibt kein Konto und keine Werbe-, Analyse- oder Tracking-Werkzeuge.</li><li>Die App hat <strong>keine Internetberechtigung.</strong> Es gibt keinen Server der Entwicklerseite, und die App sendet nichts dorthin.</li><li>Dein Haushaltsbuch liegt auf diesem Gerät. Es verlässt das Gerät nur, wenn du eine Datei exportierst, wenn du mit deinem Partner abgleichst oder wenn die automatische Android-Sicherung eingeschaltet ist.</li></ul>
+<ul><li>Es gibt kein Konto und keine Werbe-, Analyse- oder Tracking-Werkzeuge.</li><li>Die App hat <strong>keine Internetberechtigung.</strong> Es gibt keinen Server der Entwicklerseite, und die App sendet nichts dorthin.</li><li>Dein Haushaltsbuch liegt auf diesem Gerät. Es verlässt das Gerät nur, wenn du eine Datei exportierst, wenn du mit deinem Partner abgleichst, wenn du die automatische Sicherung der App einschaltest oder wenn die automatische Android-Sicherung eingeschaltet ist.</li></ul>
 <h2>Verantwortliche Stelle und Kontakt</h2>
 <p>Diese Erklärung gilt für die App Gagyebu. Verantwortlich ist JaeNova. Kontakt: <a href="mailto:monologics.io@gmail.com">monologics.io@gmail.com</a></p>
 <h2>Welche Daten die App verarbeitet</h2>
@@ -35,13 +35,16 @@ article+article{border-top:1px solid #8888;margin-top:3.5rem}
 <p>Beim Eintragen einer Buchung liest diese Funktion Summe, Datum, Geschäft sowie Namen und Preise der Artikel vom Bild oder PDF eines Kassenbons ab und füllt die Felder aus. Sie arbeitet nur, wenn du auf den Knopf tippst.</p>
 <ul><li>Der Text wird <strong>auf diesem Gerät</strong> erkannt. Die App nutzt dafür die eingebaute Texterkennung von Google (ML Kit). Weder das Bild noch das PDF noch der Text wird an Google oder die Entwicklerseite gesendet. Die Nutzungsstatistik dieser Bibliothek ist blockiert.</li><li>Das Bild nimmt die Kamera-App deines Geräts auf. Diese App hat keine Kameraberechtigung.</li><li>Ein aus der App aufgenommenes Foto liegt im privaten Zwischenspeicher der App und wird direkt nach dem Lesen gelöscht. Wird die App während des Lesens beendet, löscht sie das übrige Foto beim nächsten Öffnen, sobald eine Stunde vergangen ist.</li><li>Ein ausgewähltes Bild oder eine ausgewählte Datei wird nur gelesen. Das Original bleibt unverändert. Ein PDF wird nur zum Öffnen in den privaten Zwischenspeicher der App kopiert, die Kopie wird sofort gelöscht.</li><li>Das Bild, das PDF und der vollständige Text des Kassenbons werden nicht gespeichert. Es bleiben nur die Buchungen, die du geprüft und gespeichert hast, und die unten beschriebenen gemerkten Kategorien.</li><li>Teilst du Artikel nach Kategorie auf, stehen die Artikelnamen in der Notiz der Buchung. Bei einem geteilten Konto sieht sie auch dein Partner.</li><li>Für den nächsten Kassenbon merkt sich die App auf diesem Gerät Artikelnamen und die von dir gewählten Kategorien. Das ist in Sicherungsdateien enthalten, aber nicht in Dateien für deinen Partner.</li></ul>
 <h2>Dateien, die du exportierst</h2>
-<p>Eine Datei entsteht nur, wenn du auf Exportieren tippst, und zwar an dem Ort, den du wählst.</p>
-<ul><li>Verschlüsselte Sicherungen und Freigabepakete werden mit einem von dir festgelegten Passwort gesperrt (AES-256-GCM). Die App speichert dieses Passwort nicht.</li><li>Unverschlüsselte Sicherungen, CSV-Dateien und Dateien mit Originaltexten von Benachrichtigungen <strong>kann jeder lesen, der sie besitzt.</strong> Du entscheidest, wo sie liegen und wer sie bekommt.</li></ul>
+<p>Eine Datei entsteht nur, wenn du auf Exportieren tippst, und zwar an dem Ort, den du wählst. Die nächtliche automatische Sicherung ist unten gesondert beschrieben.</p>
+<ul><li>Verschlüsselte Sicherungen, die du selbst exportierst, und Freigabepakete werden mit einem von dir festgelegten Passwort gesperrt (AES-256-GCM). Die App speichert dieses Passwort nicht.</li><li>Unverschlüsselte Sicherungen, CSV-Dateien und Dateien mit Originaltexten von Benachrichtigungen <strong>kann jeder lesen, der sie besitzt.</strong> Du entscheidest, wo sie liegen und wer sie bekommt.</li></ul>
+<h2>Automatische Sicherung (freiwillig)</h2>
+<p>Sie läuft nur, wenn du sie in den Einstellungen einschaltest. Jede Nacht nach Mitternacht verschlüsselt die App das ganze Haushaltsbuch mit deinem Passwort und überschreibt damit die eine Datei, die du gewählt hast, auch ohne dass du die App öffnest.</p>
+<ul><li>Liegt die Datei an einem Ort wie Google Drive, übernimmt die App, die den Speicherort bereitstellt, das Hochladen. Dafür gelten die Bedingungen und die Datenschutzerklärung dieses Dienstes. Weder dieser Dienst noch die Entwicklerseite erhält das Passwort.</li><li>Das Passwort der automatischen Sicherung bleibt nur auf diesem Gerät, gesperrt mit einem Schlüssel aus dem Android Keystore. „Automatische Sicherung ausschalten“ löscht es. Eine bereits gespeicherte Datei bleibt, bis du sie selbst löschst.</li></ul>
 <h2>Abgleich mit dem Partner (freiwillig)</h2>
 <p>Der Abgleich läuft nur, wenn du ihn eingerichtet hast und auf Abgleichen tippst.</p>
 <ul><li>Die App nimmt Konten, Buchungen, Positionen, Budgets und Dauerbuchungen aus den <strong>von dir freigegebenen Geldtöpfen</strong>, dazu die verwendeten Kategorien und die Anzeigenamen der Personen, die die Einträge gemacht haben. Sie verschlüsselt sie mit deinem Passwort und schreibt sie in eine Datei an dem von dir gewählten Ort, zum Beispiel Google Drive. Danach liest sie die von dir gewählte Datei deines Partners.</li><li>Empfänger ist der Partner, dem du Datei und Passwort gibst. Das Hoch- und Herunterladen übernimmt die App, die den Speicherort bereitstellt. Dafür gelten die Bedingungen und die Datenschutzerklärung dieses Dienstes. Weder dieser Dienst noch die Entwicklerseite erhält das Passwort.</li><li>Das Passwort für den Abgleich bleibt nur auf diesem Gerät, gesperrt mit einem Schlüssel aus dem Android Keystore. „Abgleich trennen“ löscht es.</li><li>Was dein Partner bereits erhalten hat, bleibt auf dessen Gerät, auch wenn du die Freigabe beendest.</li></ul>
 <h2>Automatische Android-Sicherung</h2>
-<p>Ist auf deinem Gerät die Google-Sicherung eingeschaltet, kann Android App-Daten in deinem Google-Konto sichern oder auf ein neues Gerät übertragen. Das kann das Haushaltsbuch und gespeicherte Benachrichtigungen umfassen. Passwort und Einstellungen des Abgleichs sind ausgenommen. Diese Sicherung verarbeitet Google. Du kannst sie in den Android-Einstellungen ausschalten.</p>
+<p>Ist auf deinem Gerät die Google-Sicherung eingeschaltet, kann Android App-Daten in deinem Google-Konto sichern oder auf ein neues Gerät übertragen. Das kann das Haushaltsbuch und gespeicherte Benachrichtigungen umfassen. Passwörter und Einstellungen des Abgleichs und der eigenen automatischen Sicherung der App sind ausgenommen. Diese Sicherung verarbeitet Google. Du kannst sie in den Android-Einstellungen ausschalten.</p>
 <h2>Wer Daten erhält</h2>
 <p>Die App sendet von sich aus keine Daten an die Entwicklerseite oder an andere Unternehmen. Die Entwicklerseite verkauft keine Daten. Wie oben beschrieben gelangen Daten nur an den von dir gewählten Speicherort, an Personen, denen du Dateien gibst, und, falls eingeschaltet, in die automatische Google-Sicherung.</p>
 <p>Google Play übernimmt Installation und Updates. Google kann der Entwicklerseite Statistiken wie Installationszahlen zeigen und, wenn du auf deinem Gerät das Teilen von Diagnosedaten erlaubst, auch Fehlerberichte. Diese sind nicht dafür vorgesehen, Inhalte des Haushaltsbuchs zu enthalten, und die Entwicklerseite kann daraus nicht erkennen, wer du bist. Für diese Verarbeitung gilt die Datenschutzerklärung von Google.</p>
@@ -61,9 +64,9 @@ article+article{border-top:1px solid #8888;margin-top:3.5rem}
 </article>
 <article id="en" lang="en">
 <h1>Privacy Policy</h1>
-<p>Gagyebu (가계부) Android app · Effective 2026-12-28</p>
+<p>Gagyebu (가계부) Android app · Effective 2026-12-29</p>
 <h2>Summary</h2>
-<ul><li>There is no account, and there are no advertising, analytics or tracking tools.</li><li>The app has <strong>no internet permission.</strong> The developer runs no server, and the app sends nothing to the developer.</li><li>Your ledger is stored on this device. It leaves the device only when you export a file, when you sync with a partner, or if you have Android's automatic backup switched on.</li></ul>
+<ul><li>There is no account, and there are no advertising, analytics or tracking tools.</li><li>The app has <strong>no internet permission.</strong> The developer runs no server, and the app sends nothing to the developer.</li><li>Your ledger is stored on this device. It leaves the device only when you export a file, when you sync with a partner, when you turn on the app's own automatic backup, or if you have Android's automatic backup switched on.</li></ul>
 <h2>Developer and contact</h2>
 <p>This policy covers the Gagyebu app. The party responsible is the developer, JaeNova. Contact: <a href="mailto:monologics.io@gmail.com">monologics.io@gmail.com</a></p>
 <h2>What the app handles</h2>
@@ -77,13 +80,16 @@ article+article{border-top:1px solid #8888;margin-top:3.5rem}
 <p>When you record a transaction, this feature reads the total, date, shop name and the names and prices of the items from a picture or PDF of a receipt and fills in the fields. It works only when you tap the button.</p>
 <ul><li>The text is read <strong>on this device</strong>. The app uses Google's text recognition library (ML Kit), which is built into the app. Neither the picture, the PDF nor the text is sent to Google or the developer. The library's usage statistics are blocked.</li><li>The picture is taken by your device's camera app. This app has no camera permission.</li><li>A receipt photo taken from the app is kept in the app's private temporary storage and deleted right after it is read. If the app closes while reading, the leftover photo is deleted when you open the app after an hour has passed.</li><li>A picture or file you choose is only read. The original stays as it is. A PDF is copied to the app's private temporary storage only while it is being opened, and the copy is deleted right away.</li><li>The picture, the PDF and the full text of the receipt are not stored. What remains is the transactions you checked and saved, and the remembered categories described below.</li><li>If you split items by category, the item names go into the memo of the transaction. In a shared account, your partner can see them too.</li><li>For your next receipt, the app remembers item names and the categories you chose on this device. This is included in backup files but not in files that go to your partner.</li></ul>
 <h2>Files you export</h2>
-<p>A file is created only when you tap export, at the location you choose.</p>
-<ul><li>Encrypted backups and share packages are locked with a password you set (AES-256-GCM). The app does not store that password.</li><li>Unencrypted backups, CSV files and raw notification files <strong>can be read by anyone who has them.</strong> You decide where they are kept and who gets them.</li></ul>
+<p>A file is created only when you tap export, at the location you choose. The nightly automatic backup is described separately below.</p>
+<ul><li>Encrypted backups you export yourself and share packages are locked with a password you set (AES-256-GCM). The app does not store that password.</li><li>Unencrypted backups, CSV files and raw notification files <strong>can be read by anyone who has them.</strong> You decide where they are kept and who gets them.</li></ul>
+<h2>Automatic backup (optional)</h2>
+<p>This works only if you turn it on in the settings. Every night after midnight, the app encrypts the whole ledger with your password and writes it over the one file you chose, even if you do not open the app.</p>
+<ul><li>If you keep the file in a place such as Google Drive, the app that provides the location uploads it, under that service's own terms and privacy policy. Neither that service nor the developer receives the password.</li><li>The automatic backup password is kept on this device only, locked with a key from the Android Keystore. "Turn off automatic backup" erases it. A file that was already saved stays until you delete it yourself.</li></ul>
 <h2>Syncing with a partner (optional)</h2>
 <p>This works only after you set it up and tap Sync.</p>
 <ul><li>The app takes the accounts, transactions, holdings, budgets and recurring entries in the <strong>money pots you marked as shared</strong>, along with the categories they use and the display names of the people who made the entries. It encrypts them with your password and writes them to a file at the location you chose, such as Google Drive. It then reads the partner file you picked.</li><li>The recipient is the partner to whom you give the file and the password. The app that provides the location uploads and downloads the file, under that service's own terms and privacy policy. Neither that service nor the developer receives the password.</li><li>The sync password is kept on this device only, locked with a key from the Android Keystore. "Disconnect sync" erases it.</li><li>Records your partner has already received stay on their device even if you stop sharing.</li></ul>
 <h2>Android automatic backup</h2>
-<p>If Google backup is switched on for your device, Android may back up app data to your Google account or move it to a new device. This can include the ledger and stored notifications. The sync password and sync settings are excluded. Google handles this backup, and you can switch it off in Android's settings.</p>
+<p>If Google backup is switched on for your device, Android may back up app data to your Google account or move it to a new device. This can include the ledger and stored notifications. The passwords and settings for syncing and for the app's own automatic backup are excluded. Google handles this backup, and you can switch it off in Android's settings.</p>
 <h2>Who receives data</h2>
 <p>The app never sends data to the developer or to any other company by itself. The developer does not sell your data. As described above, data goes only to the storage location you choose, to the people you give files to and, if switched on, to Google's automatic backup.</p>
 <p>Google Play handles installation and updates. It may show the developer statistics such as install counts and, if you allow your device to share diagnostics, error reports. These are not designed to contain ledger contents, and the developer cannot tell from them who you are. Google's privacy policy applies to that processing.</p>
@@ -103,9 +109,9 @@ article+article{border-top:1px solid #8888;margin-top:3.5rem}
 </article>
 <article id="ko" lang="ko">
 <h1>개인정보처리방침</h1>
-<p>가계부(Gagyebu) 안드로이드 앱 · 시행일 2026-12-28</p>
+<p>가계부(Gagyebu) 안드로이드 앱 · 시행일 2026-12-29</p>
 <h2>요약</h2>
-<ul><li>계정이 없고, 광고·분석·추적 도구가 없습니다.</li><li>앱에는 <strong>인터넷 권한이 없습니다.</strong> 개발자의 서버도 없으며, 앱은 개발자에게 아무것도 보내지 않습니다.</li><li>가계부는 이 기기에 저장됩니다. 기기 밖으로 나가는 것은 사용자가 직접 파일로 내보내거나, 파트너와 싱크하거나, 안드로이드 자동 백업을 켜 둔 때뿐입니다.</li></ul>
+<ul><li>계정이 없고, 광고·분석·추적 도구가 없습니다.</li><li>앱에는 <strong>인터넷 권한이 없습니다.</strong> 개발자의 서버도 없으며, 앱은 개발자에게 아무것도 보내지 않습니다.</li><li>가계부는 이 기기에 저장됩니다. 기기 밖으로 나가는 것은 사용자가 직접 파일로 내보내거나, 파트너와 싱크하거나, 앱의 자동 백업을 켜거나, 안드로이드 자동 백업을 켜 둔 때뿐입니다.</li></ul>
 <h2>개발자와 문의처</h2>
 <p>이 방침은 가계부(Gagyebu) 앱에 적용됩니다. 책임자는 개발자 JaeNova입니다. 문의: <a href="mailto:monologics.io@gmail.com">monologics.io@gmail.com</a></p>
 <h2>앱이 다루는 정보</h2>
@@ -119,13 +125,16 @@ article+article{border-top:1px solid #8888;margin-top:3.5rem}
 <p>거래를 적을 때 영수증 사진이나 PDF에서 합계, 날짜, 가게 이름, 산 물건의 이름과 금액을 읽어 칸을 채우는 기능입니다. 사용자가 버튼을 누를 때만 동작합니다.</p>
 <ul><li>글자는 <strong>이 기기 안에서</strong> 읽습니다. 앱에 들어 있는 구글의 글자 인식 라이브러리(ML Kit)를 쓰며, 사진도 PDF도 읽은 글자도 구글이나 개발자에게 보내지 않습니다. 이 라이브러리의 사용 통계 전송은 막아 두었습니다.</li><li>사진은 기기의 카메라 앱이 찍습니다. 앱에는 카메라 권한이 없습니다.</li><li>앱에서 찍은 영수증 사진은 앱 전용 임시 공간에 두었다가 읽은 뒤 바로 지웁니다. 읽는 도중 앱이 꺼져 남은 사진은 한 시간이 지난 뒤 앱을 켤 때 지웁니다.</li><li>갤러리나 파일에서 고른 것은 읽기만 하고, 원본은 그대로 둡니다. PDF는 여는 동안만 앱 전용 임시 공간에 복사했다가 바로 지웁니다.</li><li>사진, PDF, 영수증 전체 글은 저장하지 않습니다. 남는 것은 사용자가 확인하고 저장한 거래와, 아래의 카테고리 기억입니다.</li><li>품목을 카테고리별로 나누면 물건 이름이 거래의 메모에 들어갑니다. 공유하는 계좌의 거래라면 파트너에게도 보입니다.</li><li>다음 영수증에서 쓰려고 물건 이름과 사용자가 고른 카테고리를 이 기기에 기억합니다. 백업 파일에는 들어가고, 파트너에게 가는 파일에는 들어가지 않습니다.</li></ul>
 <h2>사용자가 내보내는 파일</h2>
-<p>사용자가 내보내기를 누를 때만, 사용자가 고른 위치에 파일을 만듭니다.</p>
-<ul><li>암호화 백업과 공유 꾸러미는 사용자가 정한 비밀번호로 잠급니다(AES-256-GCM). 앱은 이 비밀번호를 저장하지 않습니다.</li><li>암호화하지 않은 백업, CSV, 알림 원문 파일은 <strong>누구나 읽을 수 있는 파일</strong>입니다. 어디에 두고 누구에게 줄지는 사용자가 정합니다.</li></ul>
+<p>사용자가 내보내기를 누를 때만, 사용자가 고른 위치에 파일을 만듭니다. 밤마다 저장하는 자동 백업은 아래에 따로 적었습니다.</p>
+<ul><li>직접 내보내는 암호화 백업과 공유 꾸러미는 사용자가 정한 비밀번호로 잠급니다(AES-256-GCM). 앱은 이 비밀번호를 저장하지 않습니다.</li><li>암호화하지 않은 백업, CSV, 알림 원문 파일은 <strong>누구나 읽을 수 있는 파일</strong>입니다. 어디에 두고 누구에게 줄지는 사용자가 정합니다.</li></ul>
+<h2>자동 백업 (선택 기능)</h2>
+<p>사용자가 설정에서 켠 때만 동작합니다. 매일 밤 12시가 지난 뒤, 앱을 열지 않아도 가계부 전체를 비밀번호로 암호화해 사용자가 고른 파일 하나에 덮어씁니다.</p>
+<ul><li>파일을 드라이브 같은 곳에 두면 올리는 일은 그 위치를 제공하는 앱이 하며, 그 서비스의 약관과 개인정보처리방침이 적용됩니다. 그 서비스와 개발자는 비밀번호를 받지 않습니다.</li><li>자동 백업 비밀번호는 이 기기에만, 안드로이드 보안 저장소(Keystore)의 열쇠로 잠가 보관합니다. "자동 백업 끄기"를 누르면 지웁니다. 이미 저장된 파일은 사용자가 직접 지울 때까지 남습니다.</li></ul>
 <h2>파트너와 싱크 (선택 기능)</h2>
 <p>사용자가 연결을 마치고 싱크를 누를 때만 동작합니다.</p>
 <ul><li>앱은 <strong>공유로 표시한 자금 묶음</strong>의 계좌, 거래, 종목, 예산, 정기 거래와 거기에 쓰인 분류, 적은 사람의 표시 이름을 비밀번호로 암호화해, 사용자가 고른 위치(예: 구글 드라이브)에 파일로 씁니다. 그리고 사용자가 고른 파트너의 파일을 읽습니다.</li><li>받는 사람은 사용자가 그 파일과 비밀번호를 준 파트너입니다. 파일을 올리고 내려받는 일은 그 위치를 제공하는 앱이 하며, 그 서비스의 약관과 개인정보처리방침이 적용됩니다. 그 서비스와 개발자는 비밀번호를 받지 않습니다.</li><li>싱크 비밀번호는 이 기기에만, 안드로이드 보안 저장소(Keystore)의 열쇠로 잠가 보관합니다. "싱크 연결 끊기"를 누르면 지웁니다.</li><li>파트너가 이미 받은 기록은 공유를 꺼도 파트너의 기기에 남습니다.</li></ul>
 <h2>안드로이드 자동 백업</h2>
-<p>기기에서 구글 백업을 켜 두었다면, 안드로이드가 앱 데이터를 사용자의 구글 계정에 백업하거나 새 기기로 옮길 수 있습니다. 여기에는 가계부와 저장된 알림이 포함될 수 있고, 싱크 비밀번호와 싱크 설정은 빠집니다. 이 백업은 구글이 처리하며 안드로이드 설정에서 끌 수 있습니다.</p>
+<p>기기에서 구글 백업을 켜 두었다면, 안드로이드가 앱 데이터를 사용자의 구글 계정에 백업하거나 새 기기로 옮길 수 있습니다. 여기에는 가계부와 저장된 알림이 포함될 수 있고, 싱크와 앱 자동 백업의 비밀번호와 설정은 빠집니다. 이 백업은 구글이 처리하며 안드로이드 설정에서 끌 수 있습니다.</p>
 <h2>누구에게 전달되는가</h2>
 <p>앱이 스스로 개발자나 다른 회사에 데이터를 보내는 일은 없습니다. 개발자는 사용자의 데이터를 팔지 않습니다. 데이터는 위에 적은 대로 사용자가 고른 저장 위치, 사용자가 파일을 준 사람, 그리고 켜 두었다면 구글 자동 백업에만 전달됩니다.</p>
 <p>구글 플레이는 앱 설치와 업데이트를 처리하며, 설치 수 같은 통계와 사용자가 기기에서 진단 정보 공유를 허용한 경우의 오류 보고를 개발자에게 보여줄 수 있습니다. 여기에는 가계부 내용이 들어 있지 않도록 만들었고, 개발자는 이것으로 사용자가 누구인지 알 수 없습니다. 이 처리에는 구글의 개인정보처리방침이 적용됩니다.</p>
